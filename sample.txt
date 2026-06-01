@@ -1,0 +1,3 @@
+Welcome to CODTECH Internship.
+This is Task 1 - File Handling Utility.
+File modified successfully.
